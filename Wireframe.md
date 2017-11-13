@@ -1,9 +1,9 @@
 (置頂)
 ### 中英對照 wording
-https://docs.google.com/spreadsheets/d/1jq-sfgeFiXgB6ly4HblYZBfsdNYCwJibOwVvYXo_jhQ/edit#gid=1654744243
+[Google doc](https://docs.google.com/spreadsheets/d/1jq-sfgeFiXgB6ly4HblYZBfsdNYCwJibOwVvYXo_jhQ/edit#gid=1654744243)
 
 ### Wireframe
-https://app.moqups.com/skylying/Ac5tTmrny4/view
+[Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
 --- 
 ## ggcary_v3 (11/13)
