@@ -17,8 +17,7 @@
   - 試用者為註冊會員 => 點到競猜預設 tab 為賠率競猜
 
 ### pdf 檔案
-https://ggcarrymobile.slack.com/files/U7SF2PZ3N/F7YH10ETB/ggcarry_wireframe_v2.pdf
-
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v3.pdf
 ---
 
 ## ggcary_v2 (11/10)
@@ -28,4 +27,4 @@ https://ggcarrymobile.slack.com/files/U7SF2PZ3N/F7YH10ETB/ggcarry_wireframe_v2.p
 - 把 logout 移到 profile 下面
 
 ### pdf 檔案
-https://ggcarrymobile.slack.com/files/U7SF2PZ3N/F7YH10ETB/ggcarry_wireframe_v2.pdf
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v2.pdf
