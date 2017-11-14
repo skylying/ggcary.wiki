@@ -10,6 +10,7 @@
 ### Change Log
 - 註冊頁移除 email, 改為 mobile, 並新增 mobile 驗證流程
 - 登入頁移除 social login 按鈕
+- 新增 License Agreement 頁面 (原本 About 下面那段移到獨立頁面)
 - Ranking 頁新增 Rank History 介面
 - Ranking 頁新增 Guest 介面
 - 競猜頁新增說明： 
