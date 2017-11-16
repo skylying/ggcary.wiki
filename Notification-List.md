@@ -4,7 +4,7 @@
 | 週結算  | 本週排行榜出炉，快瞧瞧你的排名！| 前往 Ranking 賠率競猜 -> 周排行 Filter |
 | 月結算  | 本月排行榜出炉，快瞧瞧你的排名！| 前往 Ranking 賠率競猜 -> 月排行 Filter |
 | 季結算  | 本季排行榜出炉，快瞧瞧你的排名！| 前往 Ranking 賠率競猜 -> 季排行 Filter  |
-| 充值入帳  | 您已經透過「QQ」順利充值 $1000 | 前往 Profile -> Deposit |
+| 充值入帳  | 您已經透過「QQ」順利充值 $1000 | 前往 Profile |
 | 任務彩金入戶  | 您已領取【于赔率金币竞猜下注1000元】任務獎勵火箭幣 x 元 | 前往 Profile -> Messages |
 | 競猜彩金入戶  | 您已領取【于赔率金币竞猜下注1000元】任務獎勵火箭幣 x 元 | 前往 Profile -> Messages |
 | 特殊活動  | {活動訊息}  | 前往 Promotion -> promotion page  |
