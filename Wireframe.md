@@ -8,6 +8,7 @@
 --- 
 ## ggcary_v4 (11/16)
 ### Change Log
+- 更新中英對照 wording
 - 手機驗證頁面的 X 為避免混淆為關閉 app, 改為 Back
 - 新增 Forget password 手機驗證流程
 - Welcome 3 頁結束後原本跳轉 News,改為先跳轉 Login
