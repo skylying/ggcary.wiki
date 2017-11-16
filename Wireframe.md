@@ -33,7 +33,7 @@
 
 
 ### pdf 檔案
-
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v4.pdf
 
 --- 
 ## ggcary_v3 (11/13)
