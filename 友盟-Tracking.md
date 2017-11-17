@@ -23,7 +23,7 @@
 | signup_verification | Back | giveup_verification | - |
 | signup_verification | Resend | signup_code_resend | - |
 | signup_verification | Verify | signup_code_verify | - |
-| signup_verification | - | signup_code_verify_failed | 驗證碼錯誤 | *
+| * signup_verification | - | signup_code_verify_failed | 驗證碼錯誤 |
 | license | - | - | - |
 |||||
 |||||
