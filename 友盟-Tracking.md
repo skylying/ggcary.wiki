@@ -13,5 +13,18 @@
 | reset_password_2 | Next | verify_number | - |
 | reset_password_2 | Resend | reset_code_resend | - |
 | reset_password_2 | - | wrong_verification_code | 驗證碼錯誤時 |
+| reset_password_3 | Submit | reset_password | - |
+| reset_password_3 | - | password_not_match | 兩次密碼不同時 |
+| signup | Close | giveup_signup | - |
+| signup | Later | skip_signup | - |
+| signup | - | signup_incorrect_format | 註冊資訊不符格式時 |
+| signup | - | signup_with_affiliate_code | Code 欄位有值時, 參數帶入 Code 值回傳 |
+| signup | - | signup_without_affiliate_code | Code 欄位有值時, 參數帶入 Code 值回傳 |
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 |||||
 
