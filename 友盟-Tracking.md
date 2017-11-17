@@ -23,11 +23,15 @@
 | signup_verification | Back | giveup_verification | - |
 | signup_verification | Resend | signup_code_resend | - |
 | signup_verification | Verify | signup_code_verify | - |
-| * signup_verification | - | signup_code_verify_failed | 驗證碼錯誤 |
+| signup_verification | - | signup_code_verify_failed | 驗證碼錯誤 |
 | license | - | - | - |
-|||||
-|||||
-|||||
+| signup_success | Continue | signup_success | - |
+| news | livechat icon | livechat_at_news | - |
+| news | promotion icon | promotion_at_news | - |
+| news | signup icon | signup_at_news | - |
+| news | deposit icon | deposit_at_news | - |
+| news_detail_{id} | - | - | - |
+| livechat | - | - | - |
 |||||
 |||||
 |||||
