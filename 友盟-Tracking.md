@@ -32,6 +32,42 @@
 | news | deposit icon | deposit_at_news | - |
 | news_detail_{id} | - | - | - |
 | livechat | - | - | - |
+| promotion | - | - | - |
+| promotion_detail_{id} | - | - | - |
+| bet_fun | livechat icon | livechat_at_bet_fun | - |
+| bet_fun | statistic icon | statistic_at_bet_fun | - |
+| bet_fun | signup icon | signup_at_bet_fun | - |
+| bet_fun | deposit icon | deposit_at_bet_fun | - |
+| bet_fun_detail_{id} | livechat icon | livechat_at_bet_fun_detail_{id} | - |
+| bet_fun_detail_{id} | statistic icon | statistic_at_bet_fun_detail_{id} | - |
+| bet_fun_detail_{id} | gold icon | livechat_at_bet_fun_detail_{id}_bet_gold | - |
+| bet_fun_detail_{id} | silver icon | livechat_at_bet_fun_detail_{id}_bet_silver | - |
+| bet_fun_detail_{id}_confirm | x icon | bet_fun_detail_{id}_confirm_cancel | - |
+| bet_fun_detail_{id}_confirm | +20 | bet_20| - |
+| bet_fun_detail_{id}_confirm | +50 | bet_50| - |
+| bet_fun_detail_{id}_confirm | +100 | bet_100| - |
+| bet_fun_detail_{id}_confirm | +200 | bet_200| - |
+| bet_fun_detail_{id}_confirm | +500 | bet_500| - |
+| bet_fun_detail_{id}_confirm | - | bet_fun_success | 下注成功時 |
+| bet_fun_detail_{id}_confirm | - | bet_fun_failed | 餘額不足時 |
+| bet_fun_detail_{id}_confirm | Deposit | bet_fun_detail_confirm_deposit | - |
+| bet_real | livechat icon | livechat_at_bet_real | - |
+| bet_real | statistic icon | statistic_at_bet_real | - |
+| bet_real | - | 3rd_party_bet_failed | 遊戲 Loading 失敗時 |
+| game_data | - | - | - |
+| sidebar | Deposit | depost_at_sidebar | - |
+| sidebar | Withdraw | withdraw_at_sidebar | - |
+| sidebar | Promotion | promotion_at_sidebar | - |
+| sidebar | Store | store_at_sidebar | - |
+| profile | Deposit | depost_at_profile | - |
+| profile | Withdraw | withdraw_at_profile | - |
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 |||||
 |||||
 |||||
