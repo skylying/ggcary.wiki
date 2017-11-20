@@ -24,7 +24,7 @@
     - Withdraw 頁新增警示訊息, 驗證完手機後方能提現
 - App Landing page 改為賠率競猜, Navigation Bar 的 News 和競猜交換位置
   - 進入競猜時必須有 Loading 的緩衝 UI 
-  - 如果使用者為 Guest, landing 頁為趣味競猜
+  - ** 如果使用者為 Guest, landing 頁為趣味競猜 ** (重要)
 - 標示現有的 webview 
   - News detail 頁 (非 News 主頁)
   - Promotion detail 頁 (非 Promotion 主頁)
