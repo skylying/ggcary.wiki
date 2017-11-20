@@ -1,10 +1,11 @@
-知乎
+## 知乎
 https://www.zhihu.com/question/33191327
 
-作者：Gavin陈晓宇
-链接：https://www.zhihu.com/question/33191327/answer/56159182
-来源：知乎
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+## 姑婆
+http://www.gupowang.com/article/view/10196
+
+## 知乎
+https://www.zhihu.com/question/33191327/answer/56159182
 
 - 物化女性。软件内姑娘太多导致的。so。。。一定要有帅哥。哪怕首页只有一个。
 - 软件名字冲突。提交时发现有软件名字一样。丫停的。只能换。想好软件名字搜一下先。
