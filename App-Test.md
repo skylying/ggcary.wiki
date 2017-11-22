@@ -2,8 +2,12 @@
 
 - Go through wireframe
 - How many resource(people, devices) can we use?
-- iOS release on  2018/1/22
-- Android release on 2018/2/9
+- iOS 
+ - App ready 1/5
+ - release on 1/22
+- Android 
+ - App ready 1/19
+ - release on 2/9
 
 ## Operation System
 
