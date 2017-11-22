@@ -1,5 +1,9 @@
 # Test Scope 
 
+- How many resource(people, devices) can we use?
+- iOS release on  2018/1/22
+- Android release on 2018/2/9
+
 ## Operation System
 
 - iOS 9+
