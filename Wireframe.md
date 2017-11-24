@@ -10,12 +10,12 @@
 ### Change Log
 - 新增 news 的閱覽量數字顯示
 - 新增 Withdraw (Mobile Not Verified) 頁面
- - 頁內按鈕點擊直接跳轉 Profile => Profile Settings
+  - 頁內按鈕點擊直接跳轉 Profile => Profile Settings
 - 新增 Withdraw (Verified but no account) 頁面
 - 合併 Profile setting 裡面的 edit 與 verify 按鈕, 並整合兩個 flow
 - 每一獨立頁面左上角新增友盟 tracking 的 page name
 - 初次進入 app 時, 在為登入的狀況下, landing page 改為趣味競猜 (之前是賠率競猜)
- - 在登入的狀況下, landing page 為賠率競猜
+  - 在登入的狀況下, landing page 為賠率競猜
 
 ### pdf 檔案
 https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v5.pdf
