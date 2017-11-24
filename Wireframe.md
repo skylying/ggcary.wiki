@@ -17,9 +17,8 @@
 - 初次進入 app 時, 在為登入的狀況下, landing page 改為趣味競猜 (之前是賠率競猜)
  - 在登入的狀況下, landing page 為賠率競猜
 
-
-
 ### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v5.pdf
 
 --- 
 ## ggcary_v4 (11/16)
