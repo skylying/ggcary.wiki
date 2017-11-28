@@ -21,7 +21,7 @@
     - 個人帳戶
 - Withdraw 改變, 列出四項必填訊息, 並引導使用者到 Profile Setting 補足後才能進行提款
 - 新增 Verification Email UI
-- 本地銀行充值與 web sync, 移除充值時間與來源帳戶這兩個選項, 新增存款人姓名
+- 本地銀行充值與 web UI 同步, 移除充值時間與來源帳戶這兩個選項, 新增存款人姓名
 
 ### pdf 檔案
 https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v6.pdf
