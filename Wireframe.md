@@ -6,6 +6,26 @@
 [Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
 ---
+## ggcary_v6 (11/24)
+### Change Log
+- welcome page 新增一頁, 並調整文案
+- 新增 App splash page
+- 移除註冊成功的 popup dialog
+- 大幅簡化註冊流程
+  - 現在註冊只剩下帳號密碼便可通關, 其餘資訊全部放在 Profile Setting 裡面補足
+  - Withdraw 前需填妥四大訊息, 每填完一個 (或驗證完) 皆會收到小筆金額獎賞 (數字另議)
+    - 真實姓名
+    - 手機
+    - 信箱
+    - 個人帳戶
+- Withdraw 改變, 列出四項必填訊息, 並引導使用者到 Profile Setting 補足後才能進行提款
+- 新增 Verification Email UI
+- 本地銀行充值與 web sync, 移除充值時間與來源帳戶這兩個選項, 新增存款人姓名
+
+### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v6.pdf
+
+---
 ## ggcary_v5 (11/24)
 ### Change Log
 - 新增 news 的閱覽量數字顯示
