@@ -6,7 +6,8 @@
 [Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
 ---
-## ggcary_v6 (11/24)
+
+## ggcary_v6 (11/28)
 ### Change Log
 - welcome page 新增一頁, 並調整文案
 - 新增 App splash page
