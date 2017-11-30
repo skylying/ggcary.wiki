@@ -21,6 +21,7 @@
     - 個人帳戶
 - Withdraw 改變, 列出四項必填訊息, 並引導使用者到 Profile Setting 補足後才能進行提款
 - 新增 Verification Email UI
+- 在賠率競猜新增賽事分析頁入口按鈕, 後面新增賽事分析的 listview + detail view
 - 本地銀行充值與 web UI 同步, 移除充值時間與來源帳戶這兩個選項, 新增存款人姓名
 
 ### pdf 檔案
