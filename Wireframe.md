@@ -7,6 +7,20 @@
 
 ---
 
+## ggcary_v7 (12/8)
+### Change Log
+- 新增 app 更新介面, 分兩種狀況, 非強制更新與強制更新
+- Reset Password 的頁面因為技術限制, 新增 username 欄位
+- profile setting 中移除 claim 按鈕, 改為統一發送任務完成獎勵訊息
+- 整合 deposit & withdraw history 到單一頁面, 用 tab 切換
+- 本地銀行充值移除存款時間和來源帳號兩個必填選項
+- 標註所有送審時需要隱藏的頁面與元件
+
+### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v7.pdf
+
+---
+
 ## ggcary_v6 (11/28)
 ### Change Log
 - welcome page 新增一頁, 並調整文案
