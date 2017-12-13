@@ -12,7 +12,7 @@
 
 - CDN
 - JS/CSS minified
-- nginx GZIP (看 server 用什麼, apache 跟 nginx 設定不太一樣)
+- nginx GZIP (看 server 用什麼, 不一定是 nginx)
 
 這三件事情最簡單, 也最有用, 效果立竿見影
 
