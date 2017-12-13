@@ -14,7 +14,7 @@ javascript 也是跑得很快的程式語言, 所以 web 前端的效能瓶頸�
 而是都會在 asset 的存取, 所以我們的大方向就是朝著「加快資源存取速度」這個方向走
 
 - CDN
-- JS/CSS minified
+- JS/CSS minified/uglified
 - nginx GZIP (看 server 用什麼, 不一定是 nginx)
 
 這三件事情最簡單, 也最有用, 效果立竿見影
