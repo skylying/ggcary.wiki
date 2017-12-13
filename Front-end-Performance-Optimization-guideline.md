@@ -43,7 +43,9 @@ code splitting, 恩..., 小心別走火入魔了
 
 中優先的項目也算有效, 但做起來麻煩一點, 效益也沒有高優先的項目好, 之後時程比較鬆的時候再說
 
-- 減少 HTTP request, 例如 image 的 sprite, font icon (參見 bootstrap 的 icon)
+- 減少 HTTP request
+  - image 的 sprite
+  - font icon (參見 bootstrap 的 icon)
 - 圖片優化 => 請專家 Tommy 把圖片變小變漂亮
 - 用 async load js 
 - 等等
