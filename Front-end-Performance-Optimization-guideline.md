@@ -48,6 +48,7 @@ code splitting, 恩..., 小心別走火入魔了
   - font icon (參見 bootstrap 的 icon)
 - 圖片優化 => 請專家 Tommy 把圖片變小變漂亮
 - 用 async load js 
+- 用 requestAnimationFrame 取代 setTimeout
 - 等等
 
 ## 低優先
@@ -56,5 +57,4 @@ code splitting, 恩..., 小心別走火入魔了
 
 - Critical Rendering Path
 - css syntax optimization
-- 用 requestAnimationFrame 取代 setTimeout
 - 等等
