@@ -25,7 +25,7 @@
 - 是否導入 Chrome 的 application cache
 - 等等
 
-所以目前我不建議先做 Front-end 快取, 而 server API 又不是全都在我們手裡, 一下子要轉成 HTTP2 應該也不可能
+所以目前我不建議先做 Front-end 快取, 而 server API 又不是全都在我們手裡
 所以 Backend Cache 也先作罷吧..
 
 如果有時間, 有精力想做 Cache, 請參考這份簡報
