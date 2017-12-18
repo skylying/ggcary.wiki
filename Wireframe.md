@@ -5,6 +5,18 @@
 ### Wireframe
 [Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
+## ggcary_v8 (12/18) Feature Lock Version
+### Change Log
+
+- 新增趣味競猜封盤 UI
+- 賽事統計資料 & 賽果因 in-play 不支援, 移除賠率競猜上方的入口 icon
+- 移除充值頁面的小幫手文案區, 統一移到 tip icon 點擊開新頁面處理
+
+
+### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v8.pdf
+
+
 ---
 
 ## ggcary_v7 (12/8)
