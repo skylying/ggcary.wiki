@@ -5,6 +5,18 @@
 ### Wireframe
 [Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
+## ggcary_v9 (01/12)
+### Change Log
+
+- 補完所有表單 error message
+- 補充一頁 tutorial 4
+
+### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v9.pdf
+
+
+---
+
 ## ggcary_v8 (12/18) Feature Lock Version
 ### Change Log
 
