@@ -5,6 +5,18 @@
 ### Wireframe
 [Wireframe](https://app.moqups.com/skylying/Ac5tTmrny4/view)
 
+## ggcary_v10 (01/22)
+### Change Log
+
+- 修正 app tracking 會用到的所有 page name
+
+### pdf 檔案
+https://github.com/skylying/ggcary/raw/master/GGCarry_wireframe_v10.pdf
+
+
+---
+
+
 ## ggcary_v9 (01/12)
 ### Change Log
 
