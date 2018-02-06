@@ -6,8 +6,7 @@
 | 充值入帳  | 您已經透過「QQ」順利充值 $1000 | 前往 Profile |  Y |
 | 任務彩金入戶  | 您已領取【于赔率金币竞猜下注1000元】任務獎勵火箭幣 x 元 | 前往 Profile -> Messages |  Y |
 | 競猜彩金入戶  | 您已領取【于赔率金币竞猜下注1000元】任務獎勵火箭幣 x 元 | 前往 Profile -> Messages |  Y |
-| 特殊活動  | {活動訊息}  | 前往 Promotion -> promotion page  |  N |
-| 重要新聞發布  | {新聞標題}  | 前往 News -> news page |  N |
+| 客製化訊息  | {自訂訊息}  | 前往 Promotion or New detail  |  N |
 
 ---
 
