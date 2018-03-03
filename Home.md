@@ -6,5 +6,5 @@
 
 ## Service Structure
 
-![Service Structure](ggcary/GGCarry_service_structure.png)
+![Service Structure](https://github.com/skylying/ggcary/blob/master/GGCarry_service_structure.png)
 
